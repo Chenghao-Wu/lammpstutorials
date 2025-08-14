@@ -1,0 +1,25 @@
+LAMMPS Description           (1st line of file)
+
+1000 atoms         (this must be the 3rd line, 1st 2 lines are ignored)
+900 bonds                (# of bonds to be simulated)
+
+1 atom types           (# of nonbond atom types)
+1 bond types          (# of bond types = sets of bond coefficients)
+
+0 26.0 xlo xhi       (for periodic systems this is box size,
+0 26.0 ylo yhi        for non-periodic it is min/max extent of atoms)
+0 26.0 zlo zhi       (do not include this line for 2-d simulations)
+
+Masses
+
+  1 1.0 
+                      
+
+Atoms
+
+{{atom information}}
+
+
+Bonds
+
+{{bond information}}
